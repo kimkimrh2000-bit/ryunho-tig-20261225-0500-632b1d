@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "632b1d57-0fb6-4a46-96fe-689a8ae7c8aa",
+  "repository": "kimkimrh2000-bit/ryunho-tig-20261225-0500-632b1d",
+  "sourceCommit": "8a9e7773bf008662a9794302349638ec4a0f293e",
+  "request": {
+    "title": "Survey Reward Hacking in VLMs and Prepare Presentation Slides",
+    "requestCategory": "docs",
+    "scope": "Create a brief survey of papers on reward hacking in VLMs and prepare a PowerPoint presentation suitable for presenting to professors. Assumption: the survey should identify and briefly summarize relevant papers, since the project contains no tracked files or other materials that specify a paper list or presentation format.",
+    "acceptanceChecks": [
+      "A PowerPoint presentation is provided for presenting to professors.",
+      "The presentation briefly summarizes each paper included in the survey.",
+      "The presentation focuses on reward hacking in VLMs."
+    ],
+    "aiRequirement": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "source": "declared"
+    },
+    "rewardTig": "0",
+    "rewardMultiplier": "1.5",
+    "executionDeadlineAt": "2026-12-26T05:00:47.875Z",
+    "originalRequest": "Create a brief survey of papers on reward hacking in VLMs and prepare a PowerPoint presentation suitable for presenting to professors. Assumption: the survey should identify and briefly summarize relevant papers, since the project contains no tracked files or other materials that specify a paper list or presentation format.",
+    "context": "Project folder: ryunho. Git: branch main at 8a9e777; 0 changed and 0 new file(s) not yet committed. Tracked files: none.",
+    "completedWork": "Recent commits: \"Initialize project for Tokenisgold\".",
+    "constraints": [],
+    "setupSteps": [
+      "No install command was found in the project; follow its README. The project facts do not identify a README, so confirm setup requirements."
+    ],
+    "testSteps": [
+      "No test command was found in the project; review the deliverables against the acceptance checks."
+    ]
+  },
+  "layout": "tree"
+}
